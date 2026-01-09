@@ -318,15 +318,15 @@ G1_CFG = ArticulationCfg(
             stiffness={
                 ".*_hip_yaw_joint": 150.0,
                 ".*_hip_roll_joint": 150.0,
-                ".*_hip_pitch_joint": 200.0,
-                ".*_knee_joint": 200.0,
-                "torso_joint": 200.0,
+                ".*_hip_pitch_joint": 50.0,
+                ".*_knee_joint": 150.0,
+                "torso_joint": 150.0,
             },
             damping={
-                ".*_hip_yaw_joint": 5.0,
-                ".*_hip_roll_joint": 5.0,
-                ".*_hip_pitch_joint": 5.0,
-                ".*_knee_joint": 5.0,
+                ".*_hip_yaw_joint": 2.0,
+                ".*_hip_roll_joint": 2.0,
+                ".*_hip_pitch_joint": 1.5,
+                ".*_knee_joint": 4.0,
                 "torso_joint": 5.0,
             },
             armature={
@@ -338,7 +338,7 @@ G1_CFG = ArticulationCfg(
         "feet": ImplicitActuatorCfg(
             effort_limit_sim=20,
             joint_names_expr=[".*_ankle_pitch_joint", ".*_ankle_roll_joint"],
-            stiffness=20.0,
+            stiffness=40.0,
             damping=2.0,
             armature=0.01,
         ),
